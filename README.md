@@ -1,9 +1,12 @@
+
+</think>
+
 # gh-deploy
 A `gh` cli extension to approve or reject pending deployments that are waiting for review.
 
 ## Installation
 
-Installation requires a minimum version (2.0.0) of the the Github CLI to support extensions.
+Installation requires a minimum version (2.0.0) of the Github CLI to support extensions.
 
 1. Install the `gh cli` - see the [installation/upgrade instructions](https://github.com/cli/cli#installation)
 
@@ -20,7 +23,7 @@ Usage:
   gh-deploy [OPTIONS]
 
 Application Options:
-  -r, --repo=    Github reposiory name including owner
+  -r, --repo=    Github repository name including owner
   -e, --env=     Github environment name
   -i, --run-id=  Github Action run id to approve
       --approve  Approve deployment
@@ -67,5 +70,3 @@ deployment_job_name:
           ```
           <{{diffUrl}}|Link to PR diff in branch: `{{branch}}`>
 ```
-
-
